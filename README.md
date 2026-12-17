@@ -98,38 +98,39 @@ Animations and responsive transitions.
 
 ## ◈ How It Works
 
-```text
-       ┌──────────────────────┐
-       │      MONEY-VAULT     │
-       │   Secure Login Page  │
-       └──────────┬───────────┘
-                  │
-                  ▼
-       ┌──────────────────────┐
-       │   User Validation    │
-       │   Two Authorized     │
-       │       Users          │
-       └──────────┬───────────┘
-                  │
-                  ▼
-       ┌──────────────────────┐
-       │   Money Dashboard    │
-       └──────────┬───────────┘
-                  │
-          ┌───────┴────────┐
-          ▼                ▼
-   ┌─────────────┐  ┌─────────────┐
-   │ Add Entries │  │ View Total  │
-   └──────┬──────┘  └──────┬──────┘
-          │                │
-          └───────┬────────┘
-                  ▼
-       ┌──────────────────────┐
-       │   Money Management   │
-       └──────────────────────┘
-```
+```mermaid
+flowchart TD
+    A(["🚀 Start Money-Vault"]) --> B["🔐 Login Page"]
+    B --> C{"Valid User Credentials?"}
 
----
+    C -->|No| D["❌ Display Login Error"]
+    D --> B
+
+    C -->|Yes| E["📊 Money Dashboard"]
+
+    E --> F["💰 Add Money Entry"]
+    E --> G["📋 View Money Entries"]
+    E --> H["📈 View Total Collected"]
+
+    F --> I["⚙️ Process & Store Entry"]
+    I --> J["🔄 Update Money Records"]
+
+    J --> G
+    J --> H
+
+    G --> K{"Continue Managing Money?"}
+    H --> K
+
+    K -->|Yes| E
+    K -->|No| L(["🔒 Logout / End Session"])
+
+    style A fill:#14532d,color:#ffffff,stroke:#39ff14
+    style E fill:#064e3b,color:#ffffff,stroke:#39ff14
+    style H fill:#166534,color:#ffffff,stroke:#39ff14
+    style L fill:#052e16,color:#ffffff,stroke:#39ff14
+    style C fill:#1f2937,color:#ffffff,stroke:#39ff14
+    style K fill:#1f2937,color:#ffffff,stroke:#39ff14
+```
 
 ## ◈ Project Highlights
 
