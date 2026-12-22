@@ -29,8 +29,6 @@ It helps track, manage, and record collected money through a clean, calm, and us
 
 Built with HTML, CSS, and JavaScript, the application focuses on simplicity, smooth animations, and practical money management without requiring a database.
 
----
-
 ## ◈ Key Features
 
 <table>
