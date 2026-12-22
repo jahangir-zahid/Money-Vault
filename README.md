@@ -76,8 +76,6 @@ Animations and responsive transitions.
 </tr>
 </table>
 
----
-
 ## ◈ Tech Stack
 
 <div align="center">
