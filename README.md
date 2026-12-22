@@ -21,8 +21,6 @@
 
 </div>
 
----
-
 ## ◈ About The Project
 
 **Money-Vault** is a simple and secure money collection web application designed for family use.
