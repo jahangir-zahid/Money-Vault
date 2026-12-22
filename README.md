@@ -145,8 +145,6 @@ This project was developed to:
 - Improve JavaScript logic and data handling.
 - Create a useful application for personal family use.
 
----
-
 ## ◈ Developer
 
 <div align="center">
