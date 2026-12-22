@@ -165,7 +165,6 @@ Building practical projects and turning ideas into reality.
 
 </div>
 
----
 
 <div align="center">
 
